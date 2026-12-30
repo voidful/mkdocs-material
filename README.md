@@ -60,6 +60,8 @@
   </em>
 </p>
 
+Choose a page from the [documentation](docs) that has a table and a code sample. Check it at a narrow width and with keyboard navigation after changing the [theme source](src). Use this checkout’s [site configuration](mkdocs.yml) and [package scripts](package.json) to reproduce the preview.
+
 ## Features
 
 * **It's just Markdown** — write your technical documentation in plain Markdown
